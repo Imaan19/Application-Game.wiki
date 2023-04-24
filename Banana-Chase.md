@@ -2,7 +2,7 @@ Welcome to our JetFighter game wiki!
 
 # App05: JetFighter Game
 ## Description
-The object of this game is for the player(monkey) to collect as many bananas as possible before the time runs out.  The players energy increases everytime they collect a Banana.  If the player fails to collect a certain amount of bananas before the time runs out, the game is over. 
+The objective of this game is for the player to operate a jet fighter plane and to dodge the obstacles on screen. The players score will increase every time they successfully avoid an obstacle. Once the player hits an obstacle the game will finish and the players score will save so the next user can aim to beat the previous score.
 ## Features
 1. The player can move up, down, left and right by pressing the arrow keys.
 2. Bananas appear at random intervals and a random positions.
