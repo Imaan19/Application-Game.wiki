@@ -1,6 +1,6 @@
 Welcome to our JetFighter game wiki!
 
-# App05: Monkey Chase Game
+# App05: JetFighter Game
 ## Description
 The object of this game is for the player(monkey) to collect as many bananas as possible before the time runs out.  The players energy increases everytime they collect a Banana.  If the player fails to collect a certain amount of bananas before the time runs out, the game is over. 
 ## Features
