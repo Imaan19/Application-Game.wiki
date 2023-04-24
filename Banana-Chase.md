@@ -1,4 +1,4 @@
-Welcome to the Banana Chase wiki!
+Welcome to our JetFighter game wiki!
 
 # App05: Monkey Chase Game
 ## Description
