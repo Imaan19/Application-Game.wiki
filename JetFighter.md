@@ -2,7 +2,7 @@ Welcome to our JetFighter game wiki!
 
 # App05: JetFighter Game
 ## Description
-The objective of this game is for the player to operate a jet fighter plane and to dodge the obstacles on screen. The players score will increase every time they successfully avoid an obstacle. Once the player hits an obstacle the game will finish and the players score will save so the next user can aim to beat the previous score.
+The objective of this game is for the player to operate a jet fighter plane and to dodge the obstacles on screen. The players score will increase every time they successfully collect a coin. Once the player hits an obstacle the game will finish and the players score will save so the next user can aim to beat the previous score.
 ## Features
 1. The player can move up and down by pressing the arrow keys.
 2. Obstacles appear at random intervals and a random positions.
